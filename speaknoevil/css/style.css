@@ -1,0 +1,100 @@
+
+/* colors */
+:root{
+
+    --bg: #e1dcd7;
+    --text: #681515;
+    --acc-1: #bfb5af;
+    --acc-2: #dc1716;
+    --acc-3: #ab6d61;
+}
+
+see.no{
+    --bg: #ab6d61;
+    --text: #e1dcd7;
+    --acc-1: #681515;
+    --acc-2: #bfb5af;
+    --acc-3: #dc1716;
+}
+
+hear.no{
+    --bg: #bfb5af;
+    --text: #681515;
+    --acc-1: #e1dcd7;
+    --acc-2: #dc1716;
+    --acc-3: #ab6d61;
+}
+
+/* CSS resets */
+*,
+*::before
+*::after{
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+/* accessibilityyyyy */
+html {
+    font-size: 100;
+    scroll-behavior: smooth;
+}
+
+/* general */
+
+body{
+    background-color: var(--bg);
+    color: var(--text);
+    position: relative;
+    padding: 0;
+}
+
+header{
+    background-color: var(--text);
+    padding: 2rem 3rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 4rem;
+}
+
+#aboutheader{
+    display: flex;
+    justify-content: space-between;
+}
+
+header h1{
+    color: var(--acc-1);
+}
+
+header a{
+    text-decoration: none;
+    color: var(--acc-1);
+}
+
+header a:hover{
+    color: var(--acc-2);
+    cursor: pointer;
+    transition: ease 0.5s;
+}
+
+
+.flexed{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25%;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+}
