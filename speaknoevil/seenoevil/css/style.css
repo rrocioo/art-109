@@ -76,7 +76,9 @@ main{
 footer{
     display: flex;
     justify-content: center;
-    margin-top: 47%;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
 }
 
 #erase-butt{

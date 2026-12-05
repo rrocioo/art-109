@@ -92,7 +92,7 @@ header a:hover{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin-top: 25%;
+    margin-top: 15%;
     gap: 1rem;
 }
 
@@ -100,6 +100,21 @@ main{
     display: flex;
     justify-content: center;
 }
+
+#about-sect{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#about-sect h2{
+    margin: 2rem 3rem;
+}
+
+#about-sect p{
+    margin: .5rem 2rem;
+    max-width: 800px;
+}
+
 
 #nav a{
     padding: 0 2rem;
