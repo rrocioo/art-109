@@ -65,7 +65,7 @@ header a:hover{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 2rem;
+    gap: 1rem;
     margin-top: 5%;
 }
 

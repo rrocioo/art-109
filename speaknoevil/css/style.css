@@ -67,6 +67,7 @@ header{
 #aboutheader{
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 
 header h1{
@@ -92,9 +93,14 @@ header a:hover{
     justify-content: center;
     align-items: center;
     margin-top: 25%;
+    gap: 1rem;
 }
 
 main{
     display: flex;
     justify-content: center;
+}
+
+#nav a{
+    padding: 0 2rem;
 }

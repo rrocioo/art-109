@@ -1,8 +1,8 @@
 /* colors */
 :root{
     --bg: #ab6d61;
-    --text: #e1dcd7;
-    --acc-1: #681515;
+    --text: #681515;
+    --acc-1: #e1dcd7;
     --acc-2: #bfb5af;
     --acc-3: #dc1716;
 }
@@ -52,7 +52,7 @@ header a{
 }
 
 header a:hover{
-    color: var(--acc-2);
+    color: var(--acc-3);
     cursor: pointer;
     transition: ease 0.5s;
 }
@@ -65,9 +65,32 @@ header a:hover{
     justify-content: center;
     align-items: center;
     margin-top: 5%;
+    gap: 1rem;
 }
 
 main{
     display: flex;
     justify-content: center;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 47%;
+}
+
+#erase-butt{
+    background-color: var(--acc-1);
+    color: var(--text);
+    height: 23px;
+    width: 50px;
+    border-radius: 1rem;
+    border-color: var(--text);
+}
+
+#erase-butt:hover{
+    background-color: var(--acc-3);
+    color: var(--acc-1);
+    border-color: var(--acc-1);
+    transition: ease 1s;
 }
