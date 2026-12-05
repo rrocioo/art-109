@@ -1,8 +1,9 @@
-
-
-const txtReset = documentQuerySelector("#write")
-const button = documentQuerySelector(".buttons")
+// elememts
+const button = document.querySelector(".buttons")
+const txtReset = document.querySelector("#write")
 
 button.addEventListener("click", () => {
-    txtReset.value = "clear";
+    txtReset.value = "";
 })
+
+
